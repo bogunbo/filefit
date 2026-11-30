@@ -1,10 +1,10 @@
 {
-  "url": "https://filefit.me/index.html?test&selftest&v=1795446022249",
-  "when": "2026-11-23T15:00:57.976Z",
-  "seconds": 34,
+  "url": "https://filefit.me/index.html?test&selftest&v=1796053847100",
+  "when": "2026-11-30T15:51:34.284Z",
+  "seconds": 40,
   "env": {
     "version": "4.2",
-    "browser": "Chrome 157 / Linux",
+    "browser": "Chrome 158 / Linux",
     "caps": {
       "webcodecs": true,
       "audioDecoder": true,
@@ -164,7 +164,7 @@
       "ext": "mp4",
       "status": "done",
       "size": 6167515,
-      "outSize": 1680379,
+      "outSize": 1679744,
       "outName": "clip.mp4",
       "note": "",
       "trace": [
@@ -178,7 +178,7 @@
       "ext": "webm",
       "status": "done",
       "size": 1715885,
-      "outSize": 608594,
+      "outSize": 610287,
       "outName": "clip.mp4",
       "note": "",
       "trace": [
