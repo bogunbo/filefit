@@ -1,6 +1,6 @@
 {
     "days": 30,
-    "files": 188,
+    "files": 194,
     "byExt": {
         "avi": {
             "n": 4,
@@ -227,12 +227,12 @@
             "cat": "3d"
         },
         "png": {
-            "n": 8,
-            "done": 8,
+            "n": 14,
+            "done": 14,
             "skipped": 0,
             "error": 0,
-            "saved": 666.3999999999999772626324556767940521240234375,
-            "ms": 1365,
+            "saved": 1253.09999999999990905052982270717620849609375,
+            "ms": 25225,
             "notes": [],
             "cat": "image"
         },
@@ -351,6 +351,9 @@
         "Chrome 158 / Linux": {
             "done": 44,
             "skipped": 3
+        },
+        "Chrome 158 / Windows": {
+            "done": 6
         }
     },
     "problems": [
@@ -735,6 +738,28 @@
                 "h264Encode": true,
                 "h264Decode": true,
                 "aacEncode": false
+            }
+        },
+        {
+            "st": "2026-12-03T14:58:51+00:00",
+            "ip": "aa9dfff182",
+            "t": "2026-12-03T14:58:48.294Z",
+            "v": "4.2",
+            "sid": "oi75c4wp",
+            "test": false,
+            "type": "session",
+            "browser": "Chrome 158 / Windows",
+            "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "caps": {
+                "webcodecs": true,
+                "audioDecoder": true,
+                "compressionStream": true,
+                "wasm": true,
+                "cores": 8,
+                "memoryGB": 32,
+                "h264Encode": true,
+                "h264Decode": true,
+                "aacEncode": true
             }
         }
     ]
