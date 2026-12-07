@@ -1,340 +1,340 @@
 {
     "days": 30,
-    "files": 194,
+    "files": 241,
     "byExt": {
         "avi": {
-            "n": 4,
-            "done": 4,
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 217.19999999999998863131622783839702606201171875,
-            "ms": 2174,
+            "saved": 271.5,
+            "ms": 2708,
             "notes": [],
             "cat": "video"
         },
         "blend": {
-            "n": 4,
-            "done": 4,
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 386.3999999999999772626324556767940521240234375,
-            "ms": 116,
-            "notes": [],
-            "cat": "3d"
-        },
-        "bmp": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 379.19999999999998863131622783839702606201171875,
-            "ms": 346,
-            "notes": [],
-            "cat": "image"
-        },
-        "css": {
-            "n": 8,
-            "done": 8,
-            "skipped": 0,
-            "error": 0,
-            "saved": 290,
-            "ms": 149,
-            "notes": [],
-            "cat": "code"
-        },
-        "docx": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 293.6000000000000227373675443232059478759765625,
-            "ms": 1733,
-            "notes": [],
-            "cat": "document"
-        },
-        "epub": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 126.400000000000005684341886080801486968994140625,
-            "ms": 719,
-            "notes": [],
-            "cat": "document"
-        },
-        "fbx": {
-            "n": 12,
-            "done": 12,
-            "skipped": 0,
-            "error": 0,
-            "saved": 36.39999999999999857891452847979962825775146484375,
-            "ms": 31393,
-            "notes": [],
-            "cat": "3d"
-        },
-        "flv": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 340.80000000000001136868377216160297393798828125,
-            "ms": 12061,
-            "notes": [],
-            "cat": "video"
-        },
-        "glb": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 200,
-            "ms": 7468,
-            "notes": [],
-            "cat": "3d"
-        },
-        "gltf": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 163.19999999999998863131622783839702606201171875,
-            "ms": 16260,
-            "notes": [],
-            "cat": "3d"
-        },
-        "gpx": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 62.39999999999999857891452847979962825775146484375,
-            "ms": 112,
-            "notes": [],
-            "cat": "code"
-        },
-        "hdr": {
-            "n": 8,
-            "done": 4,
-            "skipped": 4,
-            "error": 0,
-            "saved": 133.599999999999994315658113919198513031005859375,
-            "ms": 628,
-            "notes": {
-                "Already RLE-compressed and ≤ #px wide — kept original. Use Aggressive or “Downscale” to shrink it further": 4
-            },
-            "cat": "3d"
-        },
-        "html": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 19.199999999999999289457264239899814128875732421875,
-            "ms": 80,
-            "notes": [],
-            "cat": "code"
-        },
-        "jpg": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 334,
-            "ms": 2666,
-            "notes": [],
-            "cat": "image"
-        },
-        "js": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 246,
-            "ms": 5580,
-            "notes": [],
-            "cat": "code"
-        },
-        "json": {
-            "n": 8,
-            "done": 8,
-            "skipped": 0,
-            "error": 0,
-            "saved": 346.3999999999999772626324556767940521240234375,
-            "ms": 122,
-            "notes": [],
-            "cat": "code"
-        },
-        "m4a": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 166,
-            "ms": 3464,
-            "notes": [],
-            "cat": "audio"
-        },
-        "mp3": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 239.599999999999994315658113919198513031005859375,
-            "ms": 5587,
-            "notes": [],
-            "cat": "audio"
-        },
-        "mp4": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 291.19999999999998863131622783839702606201171875,
-            "ms": 17982,
-            "notes": [],
-            "cat": "video"
-        },
-        "obj": {
-            "n": 8,
-            "done": 8,
-            "skipped": 0,
-            "error": 0,
-            "saved": 57.2000000000000028421709430404007434844970703125,
-            "ms": 490,
-            "notes": [],
-            "cat": "3d"
-        },
-        "pdf": {
-            "n": 24,
-            "done": 20,
-            "skipped": 4,
-            "error": 0,
-            "saved": 1410,
-            "ms": 51509,
-            "notes": {
-                "Digitally signed PDF — kept original so the signature stays valid": 4
-            },
-            "cat": "document"
-        },
-        "ply": {
-            "n": 4,
-            "done": 4,
-            "skipped": 0,
-            "error": 0,
-            "saved": 109.599999999999994315658113919198513031005859375,
+            "saved": 483,
             "ms": 164,
             "notes": [],
             "cat": "3d"
         },
-        "png": {
-            "n": 14,
-            "done": 14,
+        "bmp": {
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 1253.09999999999990905052982270717620849609375,
-            "ms": 25225,
+            "saved": 474,
+            "ms": 444,
+            "notes": [],
+            "cat": "image"
+        },
+        "css": {
+            "n": 10,
+            "done": 10,
+            "skipped": 0,
+            "error": 0,
+            "saved": 362.5,
+            "ms": 178,
+            "notes": [],
+            "cat": "code"
+        },
+        "docx": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 367,
+            "ms": 2207,
+            "notes": [],
+            "cat": "document"
+        },
+        "epub": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 158,
+            "ms": 849,
+            "notes": [],
+            "cat": "document"
+        },
+        "fbx": {
+            "n": 15,
+            "done": 15,
+            "skipped": 0,
+            "error": 0,
+            "saved": 45.5,
+            "ms": 42030,
+            "notes": [],
+            "cat": "3d"
+        },
+        "flv": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 426,
+            "ms": 14964,
+            "notes": [],
+            "cat": "video"
+        },
+        "glb": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 250,
+            "ms": 9512,
+            "notes": [],
+            "cat": "3d"
+        },
+        "gltf": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 204,
+            "ms": 22229,
+            "notes": [],
+            "cat": "3d"
+        },
+        "gpx": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 78,
+            "ms": 134,
+            "notes": [],
+            "cat": "code"
+        },
+        "hdr": {
+            "n": 10,
+            "done": 5,
+            "skipped": 5,
+            "error": 0,
+            "saved": 167,
+            "ms": 815,
+            "notes": {
+                "Already RLE-compressed and ≤ #px wide — kept original. Use Aggressive or “Downscale” to shrink it further": 5
+            },
+            "cat": "3d"
+        },
+        "html": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 24,
+            "ms": 102,
+            "notes": [],
+            "cat": "code"
+        },
+        "jpg": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 417.5,
+            "ms": 3274,
+            "notes": [],
+            "cat": "image"
+        },
+        "js": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 307.5,
+            "ms": 6244,
+            "notes": [],
+            "cat": "code"
+        },
+        "json": {
+            "n": 10,
+            "done": 10,
+            "skipped": 0,
+            "error": 0,
+            "saved": 432.99999999999994315658113919198513031005859375,
+            "ms": 157,
+            "notes": [],
+            "cat": "code"
+        },
+        "m4a": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 207.5,
+            "ms": 4297,
+            "notes": [],
+            "cat": "audio"
+        },
+        "mp3": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 299.5,
+            "ms": 7077,
+            "notes": [],
+            "cat": "audio"
+        },
+        "mp4": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 364,
+            "ms": 22806,
+            "notes": [],
+            "cat": "video"
+        },
+        "obj": {
+            "n": 10,
+            "done": 10,
+            "skipped": 0,
+            "error": 0,
+            "saved": 71.5,
+            "ms": 625,
+            "notes": [],
+            "cat": "3d"
+        },
+        "pdf": {
+            "n": 30,
+            "done": 25,
+            "skipped": 5,
+            "error": 0,
+            "saved": 1762.5,
+            "ms": 64707,
+            "notes": {
+                "Digitally signed PDF — kept original so the signature stays valid": 5
+            },
+            "cat": "document"
+        },
+        "ply": {
+            "n": 5,
+            "done": 5,
+            "skipped": 0,
+            "error": 0,
+            "saved": 137,
+            "ms": 196,
+            "notes": [],
+            "cat": "3d"
+        },
+        "png": {
+            "n": 16,
+            "done": 16,
+            "skipped": 0,
+            "error": 0,
+            "saved": 1419.6999999999998181010596454143524169921875,
+            "ms": 25916,
             "notes": [],
             "cat": "image"
         },
         "stl": {
-            "n": 8,
-            "done": 8,
+            "n": 10,
+            "done": 10,
             "skipped": 0,
             "error": 0,
-            "saved": 649.200000000000045474735088646411895751953125,
-            "ms": 213,
+            "saved": 811.5000000000001136868377216160297393798828125,
+            "ms": 310,
             "notes": [],
             "cat": "3d"
         },
         "stp": {
-            "n": 4,
-            "done": 4,
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 24.39999999999999857891452847979962825775146484375,
-            "ms": 67,
+            "saved": 30.5,
+            "ms": 85,
             "notes": [],
             "cat": "3d"
         },
         "svg": {
-            "n": 8,
-            "done": 8,
+            "n": 10,
+            "done": 10,
             "skipped": 0,
             "error": 0,
-            "saved": 285.59999999999996589394868351519107818603515625,
-            "ms": 304,
+            "saved": 357,
+            "ms": 350,
             "notes": [],
             "cat": "image"
         },
         "tar": {
-            "n": 4,
-            "done": 4,
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 369.19999999999998863131622783839702606201171875,
-            "ms": 157,
+            "saved": 461.5,
+            "ms": 190,
             "notes": [],
             "cat": "archive"
         },
         "ttf": {
-            "n": 4,
-            "done": 4,
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 263.6000000000000227373675443232059478759765625,
-            "ms": 14067,
+            "saved": 329.5,
+            "ms": 17827,
             "notes": [],
             "cat": "font"
         },
         "wav": {
-            "n": 4,
-            "done": 4,
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 363.6000000000000227373675443232059478759765625,
-            "ms": 7183,
+            "saved": 454.5,
+            "ms": 9220,
             "notes": [],
             "cat": "audio"
         },
         "webm": {
-            "n": 4,
-            "done": 4,
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 257.700000000000045474735088646411895751953125,
-            "ms": 19726,
+            "saved": 322.200000000000045474735088646411895751953125,
+            "ms": 25284,
             "notes": [],
             "cat": "video"
         },
         "webp": {
-            "n": 4,
+            "n": 5,
             "done": 0,
-            "skipped": 4,
+            "skipped": 5,
             "error": 0,
             "saved": 0,
             "ms": 0,
             "notes": {
-                "Animated image — kept original so the animation survives": 4
+                "Animated image — kept original so the animation survives": 5
             },
             "cat": "image"
         },
         "wma": {
-            "n": 4,
-            "done": 4,
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 213.599999999999994315658113919198513031005859375,
-            "ms": 3134,
+            "saved": 267,
+            "ms": 4133,
             "notes": [],
             "cat": "audio"
         },
         "wmv": {
-            "n": 4,
-            "done": 4,
+            "n": 5,
+            "done": 5,
             "skipped": 0,
             "error": 0,
-            "saved": 347.19999999999998863131622783839702606201171875,
-            "ms": 16299,
+            "saved": 434,
+            "ms": 21303,
             "notes": [],
             "cat": "video"
         }
@@ -349,14 +349,87 @@
             "skipped": 6
         },
         "Chrome 158 / Linux": {
-            "done": 44,
-            "skipped": 3
+            "done": 88,
+            "skipped": 6
         },
         "Chrome 158 / Windows": {
             "done": 6
         }
     },
     "problems": [
+        {
+            "st": "2026-12-07T15:50:57+00:00",
+            "ip": "4d0f82a2b1",
+            "t": "2026-12-07T15:50:54.945Z",
+            "v": "4.2",
+            "sid": "6dx3t3ux",
+            "test": true,
+            "type": "file",
+            "name": "signed.pdf",
+            "ext": "pdf",
+            "cat": "document",
+            "size": 912606,
+            "outSize": null,
+            "saved": 0,
+            "status": "skipped",
+            "note": "Digitally signed PDF — kept original so the signature stays valid",
+            "ms": 36,
+            "preset": "balanced",
+            "opts": "meta,webp,media,pack",
+            "trace": [
+                "handler: PDF"
+            ],
+            "browser": "Chrome 158 / Linux"
+        },
+        {
+            "st": "2026-12-07T15:50:57+00:00",
+            "ip": "4d0f82a2b1",
+            "t": "2026-12-07T15:50:54.241Z",
+            "v": "4.2",
+            "sid": "6dx3t3ux",
+            "test": true,
+            "type": "file",
+            "name": "memorial.hdr",
+            "ext": "hdr",
+            "cat": "3d",
+            "size": 1343485,
+            "outSize": null,
+            "saved": 0,
+            "status": "skipped",
+            "note": "Already RLE-compressed and ≤ 4096px wide — kept original. Use Aggressive or “Downscale” to shrink it further",
+            "ms": 8492,
+            "preset": "balanced",
+            "opts": "meta,webp,media,pack",
+            "trace": [
+                "handler: HDR environment maps",
+                "hdr 512x768, first scanline RLE"
+            ],
+            "browser": "Chrome 158 / Linux"
+        },
+        {
+            "st": "2026-12-07T15:50:39+00:00",
+            "ip": "4d0f82a2b1",
+            "t": "2026-12-07T15:50:36.896Z",
+            "v": "4.2",
+            "sid": "6dx3t3ux",
+            "test": true,
+            "type": "file",
+            "name": "anim.webp",
+            "ext": "webp",
+            "cat": "image",
+            "size": 60388,
+            "outSize": null,
+            "saved": 0,
+            "status": "skipped",
+            "note": "Animated image — kept original so the animation survives",
+            "ms": 4395,
+            "preset": "balanced",
+            "opts": "meta,webp,media,pack",
+            "trace": [
+                "handler: Photos & images"
+            ],
+            "browser": "Chrome 158 / Linux"
+        },
         {
             "st": "2026-11-30T15:51:31+00:00",
             "ip": "9dcd524030",
@@ -760,6 +833,28 @@
                 "h264Encode": true,
                 "h264Decode": true,
                 "aacEncode": true
+            }
+        },
+        {
+            "st": "2026-12-07T15:50:39+00:00",
+            "ip": "4d0f82a2b1",
+            "t": "2026-12-07T15:50:31.790Z",
+            "v": "4.2",
+            "sid": "6dx3t3ux",
+            "test": true,
+            "type": "session",
+            "browser": "Chrome 158 / Linux",
+            "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+            "caps": {
+                "webcodecs": true,
+                "audioDecoder": true,
+                "compressionStream": true,
+                "wasm": true,
+                "cores": 4,
+                "memoryGB": 16,
+                "h264Encode": true,
+                "h264Decode": true,
+                "aacEncode": false
             }
         }
     ]
