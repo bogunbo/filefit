@@ -1,7 +1,7 @@
 {
-  "url": "https://filefit.me/index.html?test&selftest&v=1796053847100",
-  "when": "2026-11-30T15:51:34.284Z",
-  "seconds": 40,
+  "url": "https://filefit.me/index.html?test&selftest&v=1796658608221",
+  "when": "2026-12-07T15:51:00.652Z",
+  "seconds": 42,
   "env": {
     "version": "4.2",
     "browser": "Chrome 158 / Linux",
@@ -164,7 +164,7 @@
       "ext": "mp4",
       "status": "done",
       "size": 6167515,
-      "outSize": 1679744,
+      "outSize": 1675428,
       "outName": "clip.mp4",
       "note": "",
       "trace": [
@@ -178,7 +178,7 @@
       "ext": "webm",
       "status": "done",
       "size": 1715885,
-      "outSize": 610287,
+      "outSize": 609419,
       "outName": "clip.mp4",
       "note": "",
       "trace": [
@@ -266,7 +266,7 @@
       "ext": "pdf",
       "status": "done",
       "size": 912531,
-      "outSize": 86554,
+      "outSize": 86555,
       "outName": "doc.pdf",
       "note": "",
       "trace": [
